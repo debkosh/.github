@@ -26,4 +26,4 @@ Tools I needed and couldn&#39;t find done right, so I built them. Open source, b
   </tr>
 </table>
 
-Also here: [project-b](https://github.com/debkosh/project-b), an experiment in browser architecture, and [linfer](https://github.com/debkosh/linfer), the local LLM setup. Everything is listed at [debkosh.com/labs](https://debkosh.com/labs).
+Also here: [Naksha](https://naksha.debkosh.com/), which plans a room from a tape measure, [project-b](https://github.com/debkosh/project-b), an experiment in browser architecture, and [linfer](https://github.com/debkosh/linfer), the local LLM setup. Everything is listed at [debkosh.com/labs](https://debkosh.com/labs).
