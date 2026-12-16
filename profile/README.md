@@ -10,7 +10,7 @@ Tools I needed and couldn&#39;t find done right, so I built them. Open source, b
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/debkosh/memd"><img src="brand/memd.svg" width="48" height="48" align="left" alt=""></a>&nbsp;<a href="https://github.com/debkosh/memd"><b>memd</b></a><br>&nbsp;File-first memory for AI agents: Markdown files you own, served to every agent over MCP.</td>
-    <td width="50%" valign="top"><a href="https://github.com/debkosh/termulaa"><img src="brand/termulaa.svg" width="48" height="48" align="left" alt=""></a>&nbsp;<a href="https://github.com/debkosh/termulaa"><b>termulaa</b></a><br>&nbsp;Your terminal and your coding agents in a browser tab, reachable from your phone.</td>
+    <td width="50%" valign="top"><a href="https://github.com/debkosh/termulaa"><img src="brand/termulaa.svg" width="48" height="48" align="left" alt=""></a>&nbsp;<a href="https://github.com/debkosh/termulaa"><b>termulaa</b></a><br>&nbsp;Your coding agents and terminals, from anywhere.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/debkosh/amarit"><img src="brand/amarit.svg" width="48" height="48" align="left" alt=""></a>&nbsp;<a href="https://github.com/debkosh/amarit"><b>amarit</b></a><br>&nbsp;Keep it alive, keep it current: restarts and self-updates for any program.</td>
